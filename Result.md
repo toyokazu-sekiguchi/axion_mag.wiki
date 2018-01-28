@@ -41,17 +41,22 @@ where
 * k_low, k_high: lowest and highest momenta of the simulation grids. They are determined by the box size and the lattice spacing, respectively.
 * k_kin_0, k_pot_0: $dphi^{0}/dt/F_a$ and $a m_a phi^{0}/F_a$ where $\phi^{0}$ is the axion zero mode.
 * k_kin_tot, k_grad_tot, k_pot_tot: average of $dphi/dt/F_a$ and $grad phi/F_a$ $a m_a phi/F_a$.
+
 momentum is in units of $a_QCD*m_a$.
 
-# $$$\_covariance\_%%%.dat  
-These files are created when _spec_est=T_ is used in the parameter file. They contain the covariance matrix between the momentum bins of the axion radiation spectrum. 
+# $$$\_spectrum.txt   
+Energy spectra of axion and gauge fields are written in this file. Between the time slices, there are two blank lines are inserted. The file contains fifteen columns:
+> tau R k kin grad_pot E_x E_y E_z B_x B_y B_z B_x^SM B_y^SM B_z^SM num_k
 
-# $$$\_spectrum\_%%%.dat  
-These files are created when _spec_est=T_ is used in the parameter file. They contain the following information of the axion radiation spectrum:
-* Comoving momentum in $\tau_c^{-1}$ (_q_)  
-* Energy spectrum of axion radiation reconstructed by the pseudo power spectrum estimator in $\tau_c^{-3}$ (_P_rec_)  
-* Energy power spectrum with mask in $\tau_c^{-3}$ (_P_raw_)  
-* Number of sampled Fourier modes in each momentum bin (_N_samples_)  
+where
+* tau: conformal time
+* R: scale factor
+* k: wave number in units of $a_QCD*m_a$.
+* kin: kinetic energy of axion
+* grad_pot: sqrt of gradient and potential energy of axion
+* E_x, E_y, E_z: electric energy of the hidden photon
+* B_x, B_y, B_z: magnetic energy of the hidden photon
+* B_x^SM, B_y^SM, B_z^SM: magnetic energy of the SM photon
+* num_k: number of k modes in the bin
 
-Each column of the files appears like
-> _q_  _P_rec_  _P_raw_  _N_samples_
+Energy densities are in units of $F_a^2*m_a^2$.
