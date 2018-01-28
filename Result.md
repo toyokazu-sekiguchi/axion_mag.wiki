@@ -15,7 +15,8 @@ where
 * R: scale factor normalized to unity at the critical time.
 * divE: divergence of the hidden electric field.
 * divB: divergence of the hidden magnetic field.
-**divE** and **divB** are in units of **F_a^2 m_a^2 a_QCD^2**.
+
+**divE** and **divB** are in units of $F_a^2 m_a^2 a_QCD^2$.
 
 # $$$_energy.txt  
 Energy densities of simulated field are written in this file. The file contains eleven columns:
@@ -29,7 +30,7 @@ where
 * E_x, E_y, E_z: energy density of the hidden electric field  
 * B_x, B_y, B_z: energy density of the hidden magnetic field
 * B_x^SM, B_x^SM, B_x^SM: energy density of the SM magnetic field  
-All the energy densities are in units of **F_a^2 m_a^2 a_QCD^2**.
+All the energy densities are in units of $F_a^2 m_a^2 a_QCD^2$.
 
 # $$$\_momentum.txt  
 Relevant comoving momenta related to tachyonic instabilities are rewritten in this file. The file contains:
