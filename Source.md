@@ -21,7 +21,7 @@ This module contains the most of relevant global variables quoted in the other m
 * Finalization of the simulation
 
 ### initial.f90  
-This module contains subrotuines
+This module contains subroutines for following functions
 * Allocation and deallocation of the allocatable array ***data*** that stores the field value of the PQ scalar
 * Generation of initial configuration with two options: 
  1. loop configuration based on the scheduled Jacobi over-relaxation method (see for refs http://www.sciencedirect.com/science/article/pii/S0021999114004173 and http://www.sciencedirect.com/science/article/pii/S002199911630198X)
