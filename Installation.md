@@ -8,7 +8,7 @@ This page describes the installation procedure of the ***axion_mag***.
 
 In addition, FFTW is required for Fourier transformation. There are two options:
 * Install the FFTW3 library from [www.fftw.org](http://www.fftw.org).
-* (Recommended) Build the wrapper interface of FFTW3 in MKL. See [the webpage of intel](https://software.intel.com/en-us/mkl-developer-reference-c-fftw3-interface-to-intel-math-kernel-library ).
+* (Recommended) Build the wrapper interface of FFTW3 in MKL. See [the webpage of Intel](https://software.intel.com/en-us/mkl-developer-reference-c-fftw3-interface-to-intel-math-kernel-library ).
 
 ### Edit the Makefile  
 There are several macros that should be set appropriately:
