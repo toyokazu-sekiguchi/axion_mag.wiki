@@ -11,10 +11,18 @@ In addition, FFTW is required for Fourier transformation. There are two options:
 * (Recommended) Build the wrapper interface of FFTW3 in MKL. See [the webpage of Intel](https://software.intel.com/en-us/mkl-developer-reference-c-fftw3-interface-to-intel-math-kernel-library ).
 
 ### Extract the source file
-Copy axion.tar.gz in a place you prefer and then extract it (i.e. _$> tar -xvf axion.tar.gz_)
+Download the file _axion_mag.tar.gz_, put it in a place you prefer and then extract it by 
+> tar -xvf axion_mag.tar.gz
+
+Do  
+> mv axion_mag/
+> ls
+and you will find
+> src  test
+Move to the directory src/ to compile source files.
 
 ### Edit the Makefile
-There are several macros that should be set appropriately:
+Before compiling source files, you need to edit Makefile in src/ directory. There are several macros that should be set appropriately:
 * _DIM_  
 The dimension of the simulation. In 3d simulation, _DIM=3_ should be used.
 * _USED_  
@@ -29,7 +37,7 @@ Path for the FFTW3 libraries. If the MKL FFTW3 interface is available, _FFTWL= -
 You need to include the path to the FFTW3 header files. If the MKL FFTW interface is available, _INCLUDE= -I$(MKLROOT)/include/fftw_ works.
 
 ### Do make
+You need to do
 > make clean  
 > make  
-
 This will create the executable file **axion_3d** in the parent directory of **src/**.
