@@ -53,10 +53,26 @@ where
 * R: scale factor
 * k: wave number in units of $a_QCD*m_a$.
 * kin: kinetic energy of axion
-* grad_pot: sqrt of gradient and potential energy of axion
+* grad_pot: sum of gradient and potential energies of axion
 * E_x, E_y, E_z: electric energy of the hidden photon
 * B_x, B_y, B_z: magnetic energy of the hidden photon
 * B_x^SM, B_y^SM, B_z^SM: magnetic energy of the SM photon
 * num_k: number of k modes in the bin
 
 Energy densities are in units of $F_a^2*m_a^2$.
+
+
+# $$$\_number.txt   
+Number (and energy) densities of axion and gauge fields are written in this file. They are computed by integrating the energy spectra written in **$$$_spectrum.txt**. The file contains twelve columns:
+> tau R num_kin ene_kin num_grad_pot kin_grad_pot num_E ene_E num_B ene_B num_B^SM ene_B^SM
+
+where
+* tau: conformal time
+* R: scale factor
+* num_kin, ene_kin: number and energy densities computed from the axion kinetic energy spectrum
+* num_grad_pot, ene_grad_pot: number and energy densities computed from the sum of axion gradient and potential energy spectra
+* num_E, ene_E: number and energy densities computed from the electric energy spectrum of the hidden photon
+* num_B, ene_B: number and energy densities computed from the magnetic energy spectrum of the hidden photon
+* num_E, ene_E: number and energy densities computed from the magnetic energy spectrum of the SM photon
+
+Number and energy densities are in units of $F_a^2*m_a$ and $F_a^2*m_a^2$, respectively.
