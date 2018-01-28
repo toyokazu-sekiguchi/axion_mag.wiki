@@ -7,26 +7,25 @@ Output filenames are in the following format:
 * _key_: The subject of the output variables as listed below.
 
 # $$$_constraint.txt   
-This file contains four columns:
+The residue of the constraint equations **div E** and **div B** are output in this file. The filecontains four columns:
 > tau R divE divB
 where
-* tau: Conformal time **tau** in units of **axion_mass** times the scale factor at the critical time, **a_QCD** (See [Usage](https://github.com/toyokazu-sekiguchi/axion_mag/wiki/Usage) for the definition of **a_QCD** at the critical time)
-* R: Scale factor normalized to unity at the critical time.
+* tau: conformal time **tau** in units of **axion_mass** times the scale factor at the critical time, **a_QCD** (See [Usage](https://github.com/toyokazu-sekiguchi/axion_mag/wiki/Usage) for the definition of **a_QCD** at the critical time)
+* R: scale factor normalized to unity at the critical time.
 * divE: divergence of the hidden electric field in units of **F_a^2 m_a a_QCD**
 * divB: divergence of the hidden magnetic field in units of **F_a^2 m_a a_QCD**
 
-Note that local and global IDs are available only when _grouping_strings=T_ is used in the parameter file.
-
-# $$$_gravspec\_%%%.dat  
-These files are created when _grav_spec=T_ is used in the parameter file. They contain the following information associated with the gravitational wave spectrum:
-* Conformal time in $\tau_c$ (_t_) 
-* Comoving momentum in $\tau_c^{-1}$ (_q_)
-* Frequency at present in Hz (_f_)
-* Power spectrum of gravitational waves (_Omega_GW_)
-* Number of sampled Fourier modes in each momentum bin (_N_samples_)
-
-Each column appears like
-> _time_  _q_  _f_  _Omega_GW_  _N_samples_
+# $$$_energy.txt  
+Energy densities of simulated field are written in this file. The file contains eleven columns:
+> tau R kin_0 pot_0 kin_tot grad_tot pot_tot E_x E_y E_z B_x B_y B_z B_x^EM B_y^EM B_z^EM
+where
+* tau: conformal time
+* R: scale factor
+* kin_0, pot_0: kinetic and potential energy densities of the axion zero mode  
+* kin_tot, grad_tot, pot_tot: kinetic, gradient and potential energy densities of the axion field including both zero and nonzero modes  
+* E_x, E_y, E_z: energy density of the hidden electric field  
+* B_x, B_y, B_z: energy density of the hidden magnetic field
+* B_x^SM, B_x^SM, B_x^SM: energy density of the SM magnetic field
 
 # $$$\_mask\_%%%-@@@.dat  
 These files are created when _spec_est=T_ is used in the parameter file. They contain the grids in the vicinity of the strings identified, which are masked in the calculation of the axion radiation spectrum. At this moment, output of different tasks are not combined and each of these are indicated by @@@.
