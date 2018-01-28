@@ -14,7 +14,7 @@ In addition, FFTW is required for Fourier transformation. There are two options:
 There are several macros that should be set appropriately:
 * _DIM_  
 The dimension of the simulation. In 3d simulation, _DIM=3_ should be used.
-* _USED_
+* _USED_ 
 This should be 1.
 * _BUILD_  
 This specifies the use of MPI. Only _BUILD ?= MPI_ is accepted.
