@@ -1,8 +1,8 @@
 In this page, the relevant output files are described. Note that following description applies only for _DIM=3_.
 
-# Rules of file names
-Output files names are in the following format:
-> _rootdir/rootname\_key\_%%%.dat_  
+# Rules of output filenames
+Output filenames are in the following format:
+> _rootdir/rootname\_key.txt_  
 * _rootdir_, _rootname_: The keys specified in the parameter file. They are collectively represented by $$$ in the following.
 * _key_: The subject of the output variables as listed below.
 * %%%: The index of the time slice. 
