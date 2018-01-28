@@ -10,6 +10,9 @@ In addition, FFTW is required for Fourier transformation. There are two options:
 * Install the FFTW3 library from [www.fftw.org](http://www.fftw.org).
 * (Recommended) Build the wrapper interface of FFTW3 in MKL. See [the webpage of Intel](https://software.intel.com/en-us/mkl-developer-reference-c-fftw3-interface-to-intel-math-kernel-library ).
 
+### Extract the source file
+Copy axion.tar.gz in a place you prefer and then extract it (i.e. _$> tar -xvf axion.tar.gz_)
+
 ### Edit the Makefile
 There are several macros that should be set appropriately:
 * _DIM_  
