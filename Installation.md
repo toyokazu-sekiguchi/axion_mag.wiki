@@ -21,7 +21,7 @@ Do
 and you will find
 > src  test  
 
-Move to the directory ***src/*** to compile source files.
+Move to the directory **src/** to compile source files.
 
 ### Edit the Makefile
 Before compiling source files, you need to edit Makefile in src/ directory. There are several macros that should be set appropriately:
@@ -42,4 +42,5 @@ You need to include the path to the FFTW3 header files. If the MKL FFTW interfac
 You need to do
 > make clean  
 > make  
+
 This will create the executable file **axion_3d** in the parent directory of **src/**.
