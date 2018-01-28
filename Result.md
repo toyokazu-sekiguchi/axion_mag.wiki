@@ -40,6 +40,8 @@ where
 * R: scale factor
 * k_low, k_high: lowest and highest momenta of the simulation grids. They are determined by the box size and the lattice spacing, respectively.
 * k_kin_0, k_pot_0: $dphi^{0}/dt/F_a$ and $a m_a phi^{0}/F_a$ where $\phi^{0}$ is the axion zero mode.
+* k_kin_tot, k_grad_tot, k_pot_tot: average of $dphi/dt/F_a$ and $grad phi/F_a$ $a m_a phi/F_a$.
+momentum is in units of $a_QCD*m_a$.
 
 # $$$\_covariance\_%%%.dat  
 These files are created when _spec_est=T_ is used in the parameter file. They contain the covariance matrix between the momentum bins of the axion radiation spectrum. 
