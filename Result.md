@@ -3,19 +3,13 @@ In this page, the relevant output files are described. Note that following descr
 # Rules of output filenames
 Output filenames are in the following format:
 > _rootdir/rootname\_key.txt_  
-* _rootdir_, _rootname_: The keys specified in the parameter file. They are collectively represented by $$$ in the following.
+* _rootdir_, _rootname_: The keys specified in the parameter file **params.ini**. They are collectively represented by $$$ in the following.
 * _key_: The subject of the output variables as listed below.
-* %%%: The index of the time slice. 
 
-
-# $$$_string\_%%%.dat  
-These files are created when _id_strings=T_ and _output_strings=T_ are used in the parameter file. They contain the following information associated with the string position identified in the simulation box:
-* Position in the lattice units (_x_,_y_,_z_)
-* Velocity (_v_x_,_v_y_,v_z_)
-* Direction (_n_x_,_n_y_,n_z_)
-* Goodness of fit in identification (_chi2_)
-* Local string group ID (_ID_loc_)
-* Global string group ID (_ID_glo_)
+# $$$_constraint.txt   
+This file contains four columns in the order as follows:
+* Conformal time **tau** in units of **axion_mass** times the scale factor at the critical time (See [Usage]() for the definition of the scale factor at the critical time)
+* Scale factor: 
 
 Each column of the file appears like
 > _x_  _y_  _z_  _v_x_  _v_y_  _v_z_  _n_x_  _n_y_  _n_z_  _chi2_  _ID_loc_  _ID_glo_
