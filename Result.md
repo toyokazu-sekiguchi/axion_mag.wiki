@@ -8,7 +8,7 @@ Output filenames are in the following format:
 
 # $$$_constraint.txt   
 This file contains four columns in the order as follows:
-* Conformal time **tau** in units of **axion_mass** times the scale factor at the critical time (See [Usage]() for the definition of the scale factor at the critical time)
+* Conformal time **tau** in units of **axion_mass** times the scale factor at the critical time (See [Usage](https://github.com/toyokazu-sekiguchi/axion_mag/wiki/Usage) for the definition of the scale factor at the critical time)
 * Scale factor: 
 
 Each column of the file appears like
