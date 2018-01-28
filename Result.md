@@ -10,6 +10,8 @@ Output filenames are in the following format:
 This file contains four columns in the order as follows:
 * Conformal time **tau** in units of **axion_mass** times the scale factor at the critical time, **a_QCD** (See [Usage](https://github.com/toyokazu-sekiguchi/axion_mag/wiki/Usage) for the definition of **a_QCD** at the critical time)
 * Scale factor normalized to unity at the critical time.
+* div E in units of **F_a^2 m_a a_QCD**
+* div B in units of **F_a^2 m_a a_QCD**
 
 Each column of the file appears like
 > _x_  _y_  _z_  _v_x_  _v_y_  _v_z_  _n_x_  _n_y_  _n_z_  _chi2_  _ID_loc_  _ID_glo_
