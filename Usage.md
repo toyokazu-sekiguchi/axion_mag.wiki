@@ -27,32 +27,32 @@ The parameter file (default:_test/test.ini_) specifies the variety of parameters
  * _boxsize_: The ratio of size of the comoving simulation box to the conformal time at the critical time. 
 
 ### Sample of the parameter file
-> rootdir = test/
-> rootname = test16
-> tmpdir = 
-> 
-> ss = 
-> 
-> ngrid = 16
-> n_chk = 20000
-> num_bin = 5
-> 
-> dry_run = F
-> 
-> FAxion = 2e17
-> alpha = 100
-> gstar = 3.5
-> mass = 1.e-30
-> temp = 0
-> slope = 0
-> 
-> switchoff_expansion = F
-> 
-> ThetaStart = 1.04707
-> RStart = 0.1
-> REnd = 40
-> eps_dtau = 5e-3
-> boxsize = 5e-1
+> rootdir = test/  
+> rootname = test16  
+> tmpdir =   
+>   
+> ss =   
+>   
+> ngrid = 16  
+> n_chk = 20000  
+> num_bin = 5  
+>   
+> dry_run = F  
+>   
+> FAxion = 2e17  
+> alpha = 100  
+> gstar = 3.5  
+> mass = 1.e-30  
+> temp = 0  
+> slope = 0  
+>   
+> switchoff_expansion = F  
+>   
+> ThetaStart = 1.04707  
+> RStart = 0.1  
+> REnd = 40  
+> eps_dtau = 5e-3  
+> boxsize = 5e-1  
 
 
 ### Execute  
@@ -77,7 +77,9 @@ For computer clusters where the Sun Grid Engine is available (e.g. ctpu-crow), a
 >#$ -pe mpich 240  
 >#$ -q all.q@compute-*  
 >  
->cd /home/USER/axion_grav  
+>cd /home/USER/axion_mag   
 >mpirun -n 240 -ppn 24 ./axion_3d_leapfrog test/test.ini -t 1. -b 32.  
+
+NB: _USER_ is the user name of you.  
 
 The job will use 240 cores which are distributed over 10 nodes.
