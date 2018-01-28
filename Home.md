@@ -1,6 +1,6 @@
 Welcome to the axion_mag wiki!
 
-Axion_magnetogenesis is a fortran code for the following purposes:
+Axion_mag is a fortran code for the following purposes:
 
 * Lattice simulations of the axion electrodynamics for the axion coupled to hidden photons
 * Computing the conversion from the hidden U(1) to the Standard Model electromagnetic fields via magnetic mixing
