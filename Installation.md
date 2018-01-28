@@ -10,7 +10,7 @@ In addition, FFTW is required for Fourier transformation. There are two options:
 * Install the FFTW3 library from [www.fftw.org](http://www.fftw.org).
 * (Recommended) Build the wrapper interface of FFTW3 in MKL. See [the webpage of Intel](https://software.intel.com/en-us/mkl-developer-reference-c-fftw3-interface-to-intel-math-kernel-library ).
 
-### Edit the Makefile  
+### Edit the Makefile
 There are several macros that should be set appropriately:
 * _DIM_  
 The dimension of the simulation. In 3d simulation, _DIM=3_ should be used.
