@@ -19,7 +19,7 @@ where
 **divE** and **divB** are in units of $F_a^2 m_a^2 a_QCD^2$.
 
 # $$$_energy.txt  
-Energy densities of simulated field are written in this file. The file contains eleven columns:
+Energy densities of simulated field are written in this file. The file contains sixteen columns:
 > tau R kin_0 pot_0 kin_tot grad_tot pot_tot E_x E_y E_z B_x B_y B_z B_x^EM B_y^EM B_z^EM  
 
 where
