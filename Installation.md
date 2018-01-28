@@ -14,8 +14,8 @@ In addition, FFTW is required for Fourier transformation. There are two options:
 There are several macros that should be set appropriately:
 * _DIM_  
 The dimension of the simulation. In 3d simulation, _DIM=3_ should be used.
-* _USETMP_  
-If _USETMP=0_, at runtime code creates temporal output files with random names in the directory specified by the environmental variable $TMP. However, some clusters (including ctpu-crow) not accept $TMP. In that case, one needs to set _USETMP=1_, which will create the output files with an extension .tmp_. 
+* _USED_
+This should be 1.
 * _BUILD_  
 This specifies the use of MPI. Only _BUILD ?= MPI_ is accepted.
 * _F90C_, _MPIF90C_  
