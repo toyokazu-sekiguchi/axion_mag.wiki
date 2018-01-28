@@ -22,8 +22,8 @@ This module contains the most of relevant global variables quoted in the other m
 
 ### initial.f90  
 This module contains subroutines for following functions
-* Allocation and deallocation of the allocatable array ***data*** that stores the field value of the PQ scalar
-* Generation of initial configuration. The axion is assumed to be homogenous and the Hidden U(1) field is distributed assuming vacuum fluctuations.
+* Allocation and deallocation of the allocatable array ***data*** that stores the field values of the axion and gauge fields.
+* Generation of initial configuration. Initially the axion is assumed to be homogenous and the Hidden U(1) field is distributed assuming vacuum fluctuations.
 
 ### evolve.f90  
 This module contains subroutines for time-evolution of the axion and gauge fields. They perform
@@ -32,15 +32,7 @@ This module contains subroutines for time-evolution of the axion and gauge field
 * Reading/writing the snapshot files for restarting.  
 
 ### spectrum.f90
-This module contains subroutines for the estimation of the energy spectrum of axion radiation. They perform  
-* Preprocessing for the pseudo power spectrum estimation (e.g. making the look-up table for the kernel used in the mask deconvolution)
-* Reading masked grids from $$$_mask_%%%-@@@.dat created in defect\_3d.f90
-* Estimating the energy spectrum using the pseudo power spectrum estimator
-* Outputting.
-
-### grav_waves.f90
-This module contains subroutines used in calculation of the gravitational wave spectrum.
-
+This module contains subroutines for the estimation of the energy spectrum of axion and gauge fields. 
 
 ### main.f90  
 This contains only the main program.
