@@ -1,7 +1,7 @@
 Here is a brief description of the source files.
 
 ### inifile.f90
-This modules contains mainly subroutines used in reading the parameter file. This is diverted from the **CAMB** (See [here](http://camb.info )), as it is declared as in the public domain.
+This modules contains mainly subroutines used in reading the parameter file. This is diverted from the **CAMB** (http://camb.info ), as it is declared as in the public domain.
 
 ### utils.f90
 This module contains global parameters subroutines controlling MPI tasks.
