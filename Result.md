@@ -7,14 +7,13 @@ Output filenames are in the following format:
 * _key_: The subject of the output variables as listed below.
 
 # $$$_constraint.txt   
-This file contains four columns in the order as follows:
-* Conformal time **tau** in units of **axion_mass** times the scale factor at the critical time, **a_QCD** (See [Usage](https://github.com/toyokazu-sekiguchi/axion_mag/wiki/Usage) for the definition of **a_QCD** at the critical time)
-* Scale factor normalized to unity at the critical time.
-* div E in units of **F_a^2 m_a a_QCD**
-* div B in units of **F_a^2 m_a a_QCD**
-
-Each column of the file appears like
-> _x_  _y_  _z_  _v_x_  _v_y_  _v_z_  _n_x_  _n_y_  _n_z_  _chi2_  _ID_loc_  _ID_glo_
+This file contains four columns:
+> tau R divE divB
+where
+* tau: Conformal time **tau** in units of **axion_mass** times the scale factor at the critical time, **a_QCD** (See [Usage](https://github.com/toyokazu-sekiguchi/axion_mag/wiki/Usage) for the definition of **a_QCD** at the critical time)
+* R: Scale factor normalized to unity at the critical time.
+* divE: divergence of the hidden electric field in units of **F_a^2 m_a a_QCD**
+* divB: divergence of the hidden magnetic field in units of **F_a^2 m_a a_QCD**
 
 Note that local and global IDs are available only when _grouping_strings=T_ is used in the parameter file.
 
