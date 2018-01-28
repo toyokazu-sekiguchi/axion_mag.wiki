@@ -9,6 +9,7 @@ Output filenames are in the following format:
 # $$$_constraint.txt   
 The residue of the constraint equations **div E** and **div B** are written in this file. The filecontains four columns:
 > tau R divE divB  
+
 where
 * tau: conformal time **tau** in units of **axion_mass** times the scale factor at the critical time, **a_QCD** (See [Usage](https://github.com/toyokazu-sekiguchi/axion_mag/wiki/Usage) for the definition of **a_QCD** at the critical time)
 * R: scale factor normalized to unity at the critical time.
@@ -19,6 +20,7 @@ where
 # $$$_energy.txt  
 Energy densities of simulated field are written in this file. The file contains eleven columns:
 > tau R kin_0 pot_0 kin_tot grad_tot pot_tot E_x E_y E_z B_x B_y B_z B_x^EM B_y^EM B_z^EM  
+
 where
 * tau: conformal time
 * R: scale factor
