@@ -26,7 +26,7 @@ where
 * kin_tot, grad_tot, pot_tot: kinetic, gradient and potential energy densities of the axion field including both zero and nonzero modes  
 * E_x, E_y, E_z: energy density of the hidden electric field  
 * B_x, B_y, B_z: energy density of the hidden magnetic field
-* B_x^SM, B_x^SM, B_x^SM: energy density of the SM magnetic field
+* B_x^SM, B_x^SM, B_x^SM: energy density of the SM magnetic field  
 All the energy densities are in units of **F_a^2 m_a^2 a_QCD^2**.
 
 # $$$\_momentum.txt  
