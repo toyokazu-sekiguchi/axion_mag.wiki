@@ -43,4 +43,4 @@ You need to do
 > make clean  
 > make  
 
-This will create the executable file **axion_3d** in the parent directory of **src/**.
+This will create the executable file **axion_3d_leapfrog** in the parent directory of **src/**.
