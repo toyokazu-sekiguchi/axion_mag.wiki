@@ -23,28 +23,13 @@ This module contains the most of relevant global variables quoted in the other m
 ### initial.f90  
 This module contains subroutines for following functions
 * Allocation and deallocation of the allocatable array ***data*** that stores the field value of the PQ scalar
-* Generation of initial configuration with two options: 
- 1. loop configuration based on the scheduled Jacobi over-relaxation method (see for refs http://www.sciencedirect.com/science/article/pii/S0021999114004173 and http://www.sciencedirect.com/science/article/pii/S002199911630198X)
- 2. thermal distribution at the PQ phase transition with random gaussian realization in the Fourier space.
+* Generation of initial configuration. The axion is assumed to be homogenous and the Hidden U(1) field is distributed assuming vacuum fluctuations.
 
 ### evolve.f90  
-This module contains subroutines for time-evolution of the PQ scalar field. They perform
+This module contains subroutines for time-evolution of the axion and gauge fields. They perform
 * Evolving the scalar fields based on the leap-frog method 
-* Calling the subroutines performing the spectrum estimation and string/wall identification
-* Reading/writing the snapshot files for restarting.
-
-### defect\_3d.f90 
-This module contains subroutines for the string/wall identification in 3-dim simulations. They perform
-* Initialization and finalization for the identification process
-* Finding strings/walls
-* Position and velocity identification of strings/walls
-* Grouping of strings/walls
-* Outputting the identified string/wall positions, velocity etc.
-* Outputting masked grids (used in spectrum.f90).
-
-
-### defect\_2d.f90 
-defect\_2d.f90 is the correspondence to defect\_3d.f90 in 2-dim simulations. Grouping of strings/walls is not supported yet. 
+* Calling the subroutines performing the energy/number/spectrum estimations.
+* Reading/writing the snapshot files for restarting.  
 
 ### spectrum.f90
 This module contains subroutines for the estimation of the energy spectrum of axion radiation. They perform  
