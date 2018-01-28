@@ -12,7 +12,7 @@ This contains parameters and subroutines related to
 2. Random number generator.
 
 ### potential.f90
-This module contains functions/subroutines associated with the Peccei-Quinn scalars. Change if you want to simulate with different potential.
+This module contains parameters/functions/subroutines associated to the axion-hidden photon model as well as cosmological ones. Some relevant model parameters can be specified in the parameter file **params.ini** and can be read at the runtime. However, one may need to change the hardcoded parameters/functions/subroutines in this module when one wants to change physical/cosmological models fundamentally.
 
 ### settings.f90  
 This module contains the most of relevant global variables quoted in the other modules. In addition, it contains subroutines for the following processes:
