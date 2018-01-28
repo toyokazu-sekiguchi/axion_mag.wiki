@@ -15,11 +15,11 @@ Download the file _axion_mag.tar.gz_, put it in a place you prefer and then extr
 > tar -xvf axion_mag.tar.gz
 
 Do  
-> mv axion_mag/
-> ls
+> mv axion_mag/  
+> ls  
 and you will find
-> src  test
-Move to the directory src/ to compile source files.
+> src  test  
+Move to the directory ***src/*** to compile source files.
 
 ### Edit the Makefile
 Before compiling source files, you need to edit Makefile in src/ directory. There are several macros that should be set appropriately:
